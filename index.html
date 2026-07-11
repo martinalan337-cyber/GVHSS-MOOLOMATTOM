@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GVHSS Moolamattom | Official Website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-[#0b2545] text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-[#134e4a] p-2 rounded-full text-white text-xl">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <span class="font-bold text-lg md:text-xl tracking-wide block">GVHSS MOOLAMATTOM</span>
+                        <span class="text-xs text-emerald-400 block -mt-1 font-medium">Govt. Vocational Higher Secondary School</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#home" class="hover:text-emerald-400 font-medium transition-colors">Home</a>
+                    <a href="#high-school" class="hover:text-emerald-400 font-medium transition-colors">High School (HS)</a>
+                    <a href="#vhse" class="hover:text-emerald-400 font-medium transition-colors">VHSE Wing</a>
+                    <a href="#dashboard-section" class="hover:text-emerald-400 font-medium transition-colors">Dashboard</a>
+                    <a href="#contact" class="hover:text-emerald-400 font-medium transition-colors">Contact</a>
+                    <button onclick="scrollToDashboard()" class="bg-[#134e4a] hover:bg-emerald-700 text-white px-4 py-2 rounded-md font-semibold text-sm transition-all shadow-sm flex items-center space-x-2">
+                        <i class="fa-solid fa-gauge-high text-xs"></i>
+                        <span>Admin Gateway</span>
+                    </button>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white hover:text-emerald-400 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0d315c] border-t border-blue-900 px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block py-2 text-white hover:text-emerald-400 font-medium">Home</a>
+            <a href="#high-school" class="block py-2 text-white hover:text-emerald-400 font-medium">High School (HS)</a>
+            <a href="#vhse" class="block py-2 text-white hover:text-emerald-400 font-medium">VHSE Wing</a>
+            <a href="#dashboard-section" class="block py-2 text-white hover:text-emerald-400 font-medium">Dashboard</a>
+            <a href="#contact" class="block py-2 text-white hover:text-emerald-400 font-medium">Contact</a>
+            <button onclick="scrollToDashboard()" class="w-full text-left bg-[#134e4a] hover:bg-emerald-700 text-white px-4 py-2 rounded-md font-semibold text-sm transition-all mt-2 flex items-center space-x-2">
+                <i class="fa-solid fa-gauge-high text-xs"></i>
+                <span>Admin Gateway</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+
+        <section id="home" class="scroll-mt-20">
+            <div class="relative bg-[#0b2545] text-white overflow-hidden py-16 md:py-28 px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
+                <div class="absolute inset-0 opacity-10 pointer-events-none">
+                    <div class="absolute -top-10 -left-10 w-96 h-96 bg-[#134e4a] rounded-full filter blur-3xl"></div>
+                    <div class="absolute -bottom-10 -right-10 w-96 h-96 bg-emerald-600 rounded-full filter blur-3xl"></div>
+                </div>
+
+                <div class="relative max-w-4xl z-10">
+                    <span class="bg-[#134e4a] text-emerald-300 text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded-full inline-block mb-4">Empowering Rural Youth</span>
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
+                        Welcome to <span class="text-emerald-400">GVHSS Moolamattom</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-8 font-light italic">
+                        "To foster academic excellence, vocational competence, and moral uprightness, shaping responsible global citizens rooted in community values."
+                    </p>
+                    
+                    <div class="w-full h-64 md:h-96 bg-slate-800 rounded-xl overflow-hidden border-4 border-slate-700 shadow-2xl flex items-center justify-center relative group">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
+                        <i class="fa-solid fa-school text-7xl text-slate-600 absolute z-0 group-hover:scale-110 transition-transform duration-300"></i>
+                        <div class="absolute bottom-6 left-6 right-6 z-20 text-left">
+                            <span class="text-emerald-400 text-xs font-bold uppercase tracking-wider block mb-1">Campus View</span>
+                            <h3 class="text-white text-xl font-bold">Main Institutional Block</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5">
+                        <div class="border-l-4 border-[#134e4a] pl-4">
+                            <h2 class="text-xs font-bold uppercase tracking-widest text-[#134e4a] mb-1">Our Heritage</h2>
+                            <h3 class="text-2xl md:text-3xl font-bold text-[#0b2545]">A Brief History of Excellence</h3>
+                        </div>
+                        <p class="mt-4 text-slate-600 leading-relaxed text-sm md:text-base">
+                            Established to serve the educational aspirations of the community nestled within the unique, hilly terrains of Moolamattom, Idukki, GVHSS Moolamattom has grown into a premier government institution. Over the decades, the school has stood as a beacon of opportunity, systematically bridging the gap between quality academic resources and rural youth.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-7 bg-white p-6 rounded-xl shadow-sm border border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="flex items-start space-x-3">
+                            <div class="text-[#134e4a] text-2xl mt-1"><i class="fa-solid fa-mountain-sun"></i></div>
+                            <div>
+                                <h4 class="font-bold text-[#0b2545] text-base">Hilly Terrain Access</h4>
+                                <p class="text-xs text-slate-500 mt-1">Providing dedicated educational equity to remote communities across the Idukki district.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="text-[#134e4a] text-2xl mt-1"><i class="fa-solid fa-users-gear"></i></div>
+                            <div>
+                                <h4 class="font-bold text-[#0b2545] text-base">Vocational Focus</h4>
+                                <p class="text-xs text-slate-500 mt-1">Equipping rural high school graduates with directly employable, industry-standard skill sets.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="text-[#134e4a] text-2xl mt-1"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4 class="font-bold text-[#0b2545] text-base">Premier Standards</h4>
+                                <p class="text-xs text-slate-500 mt-1">Consistently securing highly competitive results in both general education and arts.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="text-[#134e4a] text-2xl mt-1"><i class="fa-solid fa-seedling"></i></div>
+                            <div>
+                                <h4 class="font-bold text-[#0b2545] text-base">Holistic Growth</h4>
+                                <p class="text-xs text-slate-500 mt-1">Cultivating environmental ethics, citizenship responsibilities, and physical fitness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200 my-0">
+
+        <section id="high-school" class="py-16 bg-white scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="bg-blue-100 text-[#0b2545] text-xs font-semibold tracking-wider uppercase px-3 py-1 rounded-full">General Education</span>
+                    <h2 class="text-3xl font-bold text-[#0b2545] mt-2">High School (HS) Wing</h2>
+                    <p class="text-sm md:text-base text-slate-500 mt-2">Building solid academic foundations and fostering unique hidden talents through a comprehensive extracurricular ecosystem.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2 space-y-6">
+                        <h3 class="text-xl font-bold text-[#0b2545] flex items-center space-x-2 border-b border-slate-100 pb-2">
+                            <i class="fa-solid fa-icons text-[#134e4a]"></i>
+                            <span>Co-curricular Framework</span>
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:shadow-md transition-shadow">
+                                <div class="w-10 h-10 rounded-lg bg-[#134e4a]/10 text-[#134e4a] flex items-center justify-center font-bold mb-3"><i class="fa-solid fa-tree"></i></div>
+                                <h4 class="font-bold text-slate-800 text-base">NS (Nature Club)</h4>
+                                <p class="text-xs text-slate-500 mt-1">Promoting local environmental awareness, dynamic conservation drives, and biodiversity appreciation projects within the community.</p>
+                            </div>
+                            <div class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:shadow-md transition-shadow">
+                                <div class="w-10 h-10 rounded-lg bg-[#0b2545]/10 text-[#0b2545] flex items-center justify-center font-bold mb-3"><i class="fa-solid fa-laptop-code"></i></div>
+                                <h4 class="font-bold text-slate-800 text-base">Little Kites (IT Club)</h4>
+                                <p class="text-xs text-slate-500 mt-1">Empowering tech-savvy middle/high school students through structural ICT training, basics of coding, and hardware management.</p>
+                            </div>
+                            <div class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:shadow-md transition-shadow">
+                                <div class="w-10 h-10 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold mb-3"><i class="fa-solid fa-notes-medical"></i></div>
+                                <h4 class="font-bold text-slate-800 text-base">JRC (Junior Red Cross)</h4>
+                                <p class="text-xs text-slate-500 mt-1">Inculcating civic duties, vital humanitarian ideals, and robust first-aid response training protocols among general student peers.</p>
+                            </div>
+                            <div class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:shadow-md transition-shadow">
+                                <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center font-bold mb-3"><i class="fa-solid fa-lightbulb"></i></div>
+                                <h4 class="font-bold text-slate-800 text-base">Young Innovators Programme</h4>
+                                <p class="text-xs text-slate-500 mt-1">Nurturing creative problem solvers through guided design thinking methods to tackle local ecological or domestic concerns.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-xl border border-slate-200 bg-[#134e4a]/5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="text-2xl text-[#134e4a] mt-1"><i class="fa-solid fa-medal"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800 text-base">Dedicated Sports Training</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Providing rigorous athletic guidance across core disciplines, ensuring physical fitness alongside local school sports events representation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 flex flex-col h-full">
+                        <h3 class="text-xl font-bold text-[#0b2545] flex items-center space-x-2 border-b border-slate-200 pb-3 mb-4">
+                            <i class="fa-solid fa-thumbtack text-amber-500"></i>
+                            <span>High School Notice Board</span>
+                        </h3>
+                        <div id="hs-notice-container" class="space-y-4 flex-grow overflow-y-auto max-h-[350px] pr-2">
+                            <div class="bg-white p-4 rounded-lg shadow-xs border-l-4 border-[#134e4a] flex justify-between items-start group">
+                                <div class="flex-grow pr-2">
+                                    <span class="text-[10px] font-bold text-slate-400 block uppercase">July 10, 2026</span>
+                                    <p class="text-xs font-semibold text-slate-800 mt-1">HS Mid-Term examination schedules released. Check notice desk.</p>
+                                </div>
+                                <button onclick="deleteNotice(this)" class="delete-btn hidden text-slate-400 hover:text-red-500 text-xs p-1 transition-colors ml-1 focus:outline-none">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-xs border-l-4 border-[#134e4a] flex justify-between items-start group">
+                                <div class="flex-grow pr-2">
+                                    <span class="text-[10px] font-bold text-slate-400 block uppercase">July 04, 2026</span>
+                                    <p class="text-xs font-semibold text-slate-800 mt-1">Little Kites IT registration deadline extended to Friday evening.</p>
+                                </div>
+                                <button onclick="deleteNotice(this)" class="delete-btn hidden text-slate-400 hover:text-red-500 text-xs p-1 transition-colors ml-1 focus:outline-none">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vhse" class="py-16 bg-slate-100 scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="bg-emerald-100 text-[#134e4a] text-xs font-semibold tracking-wider uppercase px-3 py-1 rounded-full">Skill Development</span>
+                    <h2 class="text-3xl font-bold text-[#0b2545] mt-2">Vocational Wing (VHSE)</h2>
+                    <p class="text-sm md:text-base text-slate-500 mt-2">Bridging specialized professional training domains directly with secondary high school frameworks for assured job preparedness.</p>
+                </div>
+
+                <h3 class="text-xl font-bold text-[#0b2545] mb-6 flex items-center space-x-2 border-b border-slate-200 pb-2">
+                    <i class="fa-solid fa-book-bookmark text-[#134e4a]"></i>
+                    <span>Core Vocational Courses Offered</span>
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                    <div class="bg-white rounded-xl shadow-xs border border-slate-200 overflow-hidden flex flex-col">
+                        <div class="bg-[#0b2545] p-4 text-white flex items-center justify-between">
+                            <h4 class="font-bold text-sm tracking-wide">Web Developer (WDE)</h4>
+                            <i class="fa-solid fa-code text-emerald-400"></i>
+                        </div>
+                        <div class="p-5 flex-grow">
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Provides extensive practical competence in modern frontend UI architectures, essential scripting modules, structured databases, and modern deployment setups tailored to match modern software industry demands.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-xs border border-slate-200 overflow-hidden flex flex-col">
+                        <div class="bg-[#0b2545] p-4 text-white flex items-center justify-between">
+                            <h4 class="font-bold text-sm tracking-wide">Lab Technician (LTPM)</h4>
+                            <i class="fa-solid fa-microscope text-emerald-400"></i>
+                        </div>
+                        <div class="p-5 flex-grow">
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Hands-on skill delivery in fundamental Medical Laboratory Technology, covering basic chemical urinalysis procedures, clinical hematology parameters, pathology frameworks, and clinical lab safety compliance profiles.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-xs border border-slate-200 overflow-hidden flex flex-col">
+                        <div class="bg-[#0b2545] p-4 text-white flex items-center justify-between">
+                            <h4 class="font-bold text-sm tracking-wide">Diet Care & Nutrition (DIA)</h4>
+                            <i class="fa-solid fa-apple-whole text-emerald-400"></i>
+                        </div>
+                        <div class="p-5 flex-grow">
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Explores the fundamentals of human wellness parameters, specialized dietary charting methodologies, clinical community nutrition targets, and preventative therapeutic healthcare meal setups.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2 space-y-6">
+                        <h3 class="text-xl font-bold text-[#0b2545] flex items-center space-x-2 border-b border-slate-200 pb-2">
+                            <i class="fa-solid fa-handshake-angle text-[#134e4a]"></i>
+                            <span>Practical & Community Integration</span>
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
+                                <h4 class="font-bold text-[#134e4a] text-sm flex items-center space-x-2">
+                                    <i class="fa-solid fa-people-group"></i>
+                                    <span>NSS (National Service Scheme)</span>
+                                </h4>
+                                <p class="text-xs text-slate-500 mt-2">Fostering social conscience and offering robust village camp projects targeted at real community service goals within Idukki locales.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
+                                <h4 class="font-bold text-[#134e4a] text-sm flex items-center space-x-2">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                    <span>On-the-Job Training (OJT)</span>
+                                </h4>
+                                <p class="text-xs text-slate-500 mt-2">Immersing higher secondary students directly into active industrial worksites for first-hand workspace operational insights.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
+                                <h4 class="font-bold text-[#134e4a] text-sm flex items-center space-x-2">
+                                    <i class="fa-solid fa-compass"></i>
+                                    <span>Field Visits</span>
+                                </h4>
+                                <p class="text-xs text-slate-500 mt-2">Arranging structured industrial laboratory and localized technology center observations to benchmark evolving professional skills.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
+                                <h4 class="font-bold text-[#134e4a] text-sm flex items-center space-x-2">
+                                    <i class="fa-solid fa-gears"></i>
+                                    <span>VHSE YIP Chapter</span>
+                                </h4>
+                                <p class="text-xs text-slate-500 mt-2">Channelling innovative career ideas directly toward state entrepreneurship panels for structural venture backing support.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 flex flex-col h-full">
+                        <h3 class="text-xl font-bold text-[#0b2545] flex items-center space-x-2 border-b border-slate-200 pb-3 mb-4">
+                            <i class="fa-solid fa-bullhorn text-emerald-600"></i>
+                            <span>VHSE Notice Board</span>
+                        </h3>
+                        <div id="vhse-notice-container" class="space-y-4 flex-grow overflow-y-auto max-h-[350px] pr-2">
+                            <div class="bg-slate-50 p-4 rounded-lg border-l-4 border-[#0b2545] flex justify-between items-start group">
+                                <div class="flex-grow pr-2">
+                                    <span class="text-[10px] font-bold text-slate-400 block uppercase">July 09, 2026</span>
+                                    <p class="text-xs font-semibold text-slate-800 mt-1">OJT documentation submissions for WDE batch starts next Monday morning.</p>
+                                </div>
+                                <button onclick="deleteNotice(this)" class="delete-btn hidden text-slate-400 hover:text-red-500 text-xs p-1 transition-colors ml-1 focus:outline-none">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-lg border-l-4 border-[#0b2545] flex justify-between items-start group">
+                                <div class="flex-grow pr-2">
+                                    <span class="text-[10px] font-bold text-slate-400 block uppercase">July 01, 2026</span>
+                                    <p class="text-xs font-semibold text-slate-800 mt-1">LTPM clinical equipment safety workshop scheduled inside Main Lab block.</p>
+                                </div>
+                                <button onclick="deleteNotice(this)" class="delete-btn hidden text-slate-400 hover:text-red-500 text-xs p-1 transition-colors ml-1 focus:outline-none">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard-section" class="py-16 bg-[#0b2545] text-white scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <h2 class="text-3xl font-bold text-white">Institutional Dashboard</h2>
+                    <p class="text-slate-400 text-xs md:text-sm mt-2">Public performance metrics, calendar tracking modules, and staff content management options.</p>
+                </div>
+
+                <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+                    <div class="md:col-span-4 bg-slate-900/60 p-6 rounded-2xl border border-slate-800 flex flex-col justify-between">
+                        <div>
+                            <span class="text-emerald-400 font-bold uppercase text-[10px] tracking-wider block mb-1">Academic Calendar</span>
+                            <h3 class="text-lg font-bold text-white">Upcoming Events</h3>
+                            <ul class="mt-4 space-y-3 text-xs text-slate-300">
+                                <li class="flex items-center space-x-2"><i class="fa-regular fa-calendar-check text-[#134e4a]"></i> <span>July 24: PTA General Meeting</span></li>
+                                <li class="flex items-center space-x-2"><i class="fa-regular fa-calendar-check text-[#134e4a]"></i> <span>Aug 03: Science Exhibition</span></li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800 text-[11px] text-slate-400">
+                            Updated: July 2026
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-8 bg-slate-900 p-6 rounded-2xl border border-slate-800 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-amber-400 font-bold uppercase text-[10px] tracking-wider block mb-1">Restricted Area</span>
+                                    <h3 class="text-xl font-bold text-white">Management Systems</h3>
+                                </div>
+                                <div id="auth-indicator" class="text-xs font-mono bg-red-950 text-red-400 px-2 py-0.5 rounded border border-red-900">
+                                    Status: Locked
+                                </div>
+                            </div>
+                            <p class="text-xs text-slate-400 mt-2 max-w-xl">
+                                System console options for updating active notice desks, content components, and publishing or removing dynamic data arrays across the website.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <button id="admin-init-btn" onclick="openSecureLoginModal()" class="bg-[#134e4a] hover:bg-emerald-700 text-white font-semibold text-sm p-4 rounded-xl flex items-center justify-between transition-all shadow-md group">
+                                <div class="flex items-center space-x-3">
+                                    <i class="fa-solid fa-lock-open text-emerald-400 group-hover:rotate-12 transition-transform"></i>
+                                    <span class="text-left block font-bold text-xs tracking-wide">Access Admin Controls</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                            </button>
+
+                            <div id="dashboard-cms-actions" class="hidden sm:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <button onclick="triggerCMSAction('Edit Website Content')" class="bg-slate-800 hover:bg-slate-700 p-3 rounded-lg border border-slate-700 text-left transition-colors">
+                                    <i class="fa-solid fa-pen-to-square text-emerald-400 block mb-1 text-sm"></i>
+                                    <span class="font-bold text-xs text-white block">Edit Content</span>
+                                </button>
+                                <button onclick="openNoticeDrawerForm('HS')" class="bg-slate-800 hover:bg-slate-700 p-3 rounded-lg border border-slate-700 text-left transition-colors">
+                                    <i class="fa-solid fa-file-circle-plus text-blue-400 block mb-1 text-sm"></i>
+                                    <span class="font-bold text-xs text-white block">Post HS Notice</span>
+                                </button>
+                                <button onclick="openNoticeDrawerForm('VHSE')" class="bg-slate-800 hover:bg-slate-700 p-3 rounded-lg border border-slate-700 text-left transition-colors">
+                                    <i class="fa-solid fa-folder-plus text-purple-400 block mb-1 text-sm"></i>
+                                    <span class="font-bold text-xs text-white block">Post VHSE Notice</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="dash-notice-form" class="hidden mt-4 bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
+                            <h4 id="dash-drawer-title" class="text-xs font-bold text-white"></h4>
+                            <textarea id="dash-notice-input" rows="2" class="w-full bg-slate-900 border border-slate-700 rounded-md p-2 text-xs text-white focus:outline-none focus:border-emerald-500" placeholder="Type administrative text notice..."></textarea>
+                            <div class="flex justify-end space-x-2">
+                                <button onclick="closeDashNoticeForm()" class="bg-slate-800 text-slate-300 text-[11px] font-semibold px-2.5 py-1 rounded">Cancel</button>
+                                <button onclick="publishDashNotice()" class="bg-emerald-600 text-white text-[11px] font-semibold px-3 py-1 rounded">Publish</button>
+                            </div>
+                        </div>
+
+                        <div id="logout-container" class="hidden mt-4 pt-2 text-left">
+                            <button onclick="disconnectAdminSession()" class="text-xs text-slate-500 hover:text-red-400 underline transition-colors">
+                                Disconnect Session
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="secure-auth-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-black/70 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-800 w-full max-w-sm rounded-xl p-6 shadow-2xl relative">
+            <button onclick="closeSecureLoginModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div class="text-center mb-4">
+                <div class="w-10 h-10 rounded-full bg-emerald-950 border border-emerald-800 text-emerald-400 flex items-center justify-center mx-auto text-lg mb-2">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="text-white font-bold text-base">Security Verification</h3>
+                <p class="text-[11px] text-slate-400 mt-1">Please enter administrative access credentials to proceed.</p>
+            </div>
+            <div id="modal-error" class="hidden text-[11px] bg-red-950 border border-red-900 text-red-300 p-2.5 rounded mb-3"></div>
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-[11px] text-slate-400 font-medium mb-1">User ID</label>
+                    <input type="text" id="modal-user" class="w-full bg-slate-950 border border-slate-700 rounded p-2 text-xs text-white focus:outline-none focus:border-emerald-500">
+                </div>
+                <div>
+                    <label class="block text-[11px] text-slate-400 font-medium mb-1">Password</label>
+                    <input type="password" id="modal-pass" class="w-full bg-slate-950 border border-slate-700 rounded p-2 text-xs text-white focus:outline-none focus:border-emerald-500">
+                </div>
+                <button onclick="verifyModalCredentials()" class="w-full bg-[#134e4a] hover:bg-emerald-700 text-white font-semibold text-xs py-2 rounded transition-colors mt-2">
+                    Verify Identity
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-slate-900 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-3">
+                <div class="flex items-center space-x-2 text-white">
+                    <i class="fa-solid fa-school text-[#134e4a] text-xl"></i>
+                    <span class="font-bold tracking-wide">GVHSS MOOLAMATTOM</span>
+                </div>
+                <p class="text-xs leading-relaxed max-w-sm">
+                    A premier institutional ecosystem providing quality secondary study systems along with targeted vocational streams for sustainable career security.
+                </p>
+            </div>
+            <div class="space-y-3">
+                <h4 class="text-white text-sm font-bold uppercase tracking-wider">Contact Directory</h4>
+                <ul class="space-y-2 text-xs">
+                    <li class="flex items-start space-x-2">
+                        <i class="fa-solid fa-location-dot mt-0.5 text-emerald-500"></i>
+                        <span>Moolamattom, Idukki, Kerala, Pincode: 685588</span>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fa-solid fa-phone text-emerald-500"></i>
+                        <span>+91 4862 252X00</span>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fa-solid fa-envelope text-emerald-500"></i>
+                        <span>gvhssmoolamattom@gmail.com</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <h4 class="text-white text-sm font-bold uppercase tracking-wider">Academic Wings</h4>
+                <div class="flex flex-col space-y-2 text-xs">
+                    <a href="#high-school" class="hover:text-emerald-400 transition-colors">High School Curriculum</a>
+                    <a href="#vhse" class="hover:text-emerald-400 transition-colors">Vocational Education (VHSE)</a>
+                    <span class="text-[10px] text-slate-600 italic">No generic Higher Secondary streams supported.</span>
+                </div>
+            </div>
+        </div>
+        <div class="bg-slate-950 py-4 text-center text-[11px] border-t border-slate-900">
+            <p>&copy; 2026 GVHSS Moolamattom. All Rights Reserved. Managed by Department of General & Vocational Education.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Track globally whether the user has logged in
+        let isAdminAuthenticated = false;
+
+        // Mobile Menu toggle handler
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a, #mobile-menu button').forEach(item => {
+            item.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        function scrollToDashboard() {
+            document.getElementById('dashboard-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Modal Controls
+        function openSecureLoginModal() {
+            document.getElementById('modal-error').classList.add('hidden');
+            document.getElementById('modal-user').value = '';
+            document.getElementById('modal-pass').value = '';
+            document.getElementById('secure-auth-modal').classList.remove('hidden');
+        }
+
+        /* Remainder logic fixes inside modal block closure elements */
+        function closeSecureLoginModal() {
+            document.getElementById('secure-auth-modal').classList.add('hidden');
+        }
+
+        // Authentication Handler
+        function verifyModalCredentials() {
+            const u = document.getElementById('modal-user').value;
+            const p = document.getElementById('modal-pass').value;
+            const errorElement = document.getElementById('modal-error');
+
+            if(u === 'user' && p === 'password') {
+                errorElement.classList.add('hidden');
+                closeSecureLoginModal();
+                isAdminAuthenticated = true;
+                unlockAdminPanelControls();
+            } else {
+                errorElement.innerText = "Invalid access verification credentials.";
+                errorElement.classList.remove('hidden');
+            }
+        }
+
+        function unlockAdminPanelControls() {
+            document.getElementById('admin-init-btn').classList.add('hidden');
+            document.getElementById('dashboard-cms-actions').classList.remove('hidden');
+            document.getElementById('logout-container').classList.remove('hidden');
+            
+            const indicator = document.getElementById('auth-indicator');
+            indicator.className = "text-xs font-mono bg-emerald-950 text-emerald-400 px-2 py-0.5 rounded border border-emerald-900";
+            indicator.innerText = "Status: Authenticated Admin";
+
+            // Reveal all delete buttons inside notice boards dynamically
+            document.querySelectorAll('.delete-btn').forEach(btn => {
+                btn.classList.remove('hidden');
+            });
+        }
+
+        function disconnectAdminSession() {
+            closeDashNoticeForm();
+            document.getElementById('dashboard-cms-actions').classList.add('hidden');
+            document.getElementById('logout-container').classList.add('hidden');
+            document.getElementById('admin-init-btn').classList.remove('hidden');
+
+            const indicator = document.getElementById('auth-indicator');
+            indicator.className = "text-xs font-mono bg-red-950 text-red-400 px-2 py-0.5 rounded border border-red-900";
+            indicator.innerText = "Status: Locked";
+
+            isAdminAuthenticated = false;
+            // Hide delete buttons when admin logs out
+            document.querySelectorAll('.delete-btn').forEach(btn => {
+                btn.classList.add('hidden');
+            });
+        }
+
+        // Action Callback Simulators
+        function triggerCMSAction(actionName) {
+            alert(`[CMS Active]: Option "${actionName}" triggered. Core layouts updated.`);
+        }
+
+        let dashActiveWing = "";
+
+        function openNoticeDrawerForm(wing) {
+            dashActiveWing = wing;
+            document.getElementById('dash-notice-input').value = "";
+            document.getElementById('dash-drawer-title').innerText = `Write announcement entry for: ${wing === 'HS' ? 'High School Wing' : 'VHSE Wing'}`;
+            document.getElementById('dash-notice-form').classList.remove('hidden');
+        }
+
+        function closeDashNoticeForm() {
+            document.getElementById('dash-notice-form').classList.add('hidden');
+            dashActiveWing = "";
+        }
+
+        function publishDashNotice() {
+            const content = document.getElementById('dash-notice-input').value.trim();
+            if(!content) {
+                alert("Announcement description text required.");
+                return;
+            }
+
+            const targetBox = dashActiveWing === 'HS' ? 'hs-notice-container' : 'vhse-notice-container';
+            const targetContainer = document.getElementById(targetBox);
+            const node = document.createElement('div');
+
+            if (dashActiveWing === 'HS') {
+                node.className = "bg-white p-4 rounded-lg shadow-xs border-l-4 border-[#134e4a] flex justify-between items-start group";
+            } else {
+                node.className = "bg-slate-50 p-4 rounded-lg border-l-4 border-[#0b2545] flex justify-between items-start group";
+            }
+
+            const stamp = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: '2-digit' });
+            
+            // Notice structure containing content box and delete control toggle button element
+            node.innerHTML = `
+                <div class="flex-grow pr-2">
+                    <span class="text-[10px] font-bold text-slate-400 block uppercase">${stamp}</span>
+                    <p class="text-xs font-semibold text-slate-800 mt-1">${content}</p>
+                </div>
+                <button onclick="deleteNotice(this)" class="delete-btn ${isAdminAuthenticated ? '' : 'hidden'} text-slate-400 hover:text-red-500 text-xs p-1 transition-colors ml-1 focus:outline-none">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+            `;
+
+            targetContainer.insertBefore(node, targetContainer.firstChild);
+            alert(`Notice successfully dispatched to ${dashActiveWing} notice board framework!`);
+            closeDashNoticeForm();
+        }
+
+        // Logic function allowing notice items elimination out of array collection sets
+        function deleteNotice(buttonElement) {
+            if (confirm("Are you sure you want to completely remove this notice entry?")) {
+                const noticeCard = buttonElement.parentElement;
+                noticeCard.remove();
+            }
+        }
+    </script>
+</body>
+</html>
